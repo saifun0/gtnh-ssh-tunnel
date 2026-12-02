@@ -1,0 +1,38 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.factorypath
+
+# Gradle / build output
+.gradle/
+build/
+bin/
+out/
+run/
+user.properties
+addon.local.gradle
+addon.local.gradle.kts
+addon.late.local.gradle
+addon.late.local.gradle.kts
+.java-version
+
+# Never commit secrets: keys, local configs, env files
+*.env*
+*.pem
+*.key
+id_rsa*
+id_ecdsa*
+id_ed25519*
+known_hosts
+sshtunnel.cfg
+
+# Logs / OS
+*.log*
+*.DS_Store
+Thumbs.db

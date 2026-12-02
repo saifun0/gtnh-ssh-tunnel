@@ -1,0 +1,9 @@
+/*
+ * Dependencies of the SSH Tunnel mod.
+ *
+ * JSch (maintained fork by mwiede) provides the built-in SSH client. It is shaded into the mod jar
+ * under a relocated package so it can never clash with another mod that happens to bundle JSch.
+ */
+dependencies {
+    shadowImplementation("com.github.mwiede:jsch:2.28.8")
+}

@@ -1,0 +1,21 @@
+{
+	"modListVersion": 2,
+	"modList": [{
+		"modid": "${modId}",
+		"name": "${modName}",
+		"description": "Server-side mod that exposes your Minecraft server to the internet through an auto-reconnecting SSH reverse tunnel (ssh -R) to a VPS. No port forwarding on your router needed; clients do not need this mod.",
+		"version": "${modVersion}",
+		"mcversion": "${minecraftVersion}",
+		"url": "https://github.com/saifun0/gtnh-ssh-tunnel",
+		"updateUrl": "",
+		"authorList": ["Saifun"],
+		"credits": "SSH client: JSch (https://github.com/mwiede/jsch), BSD license.",
+		"logoFile": "",
+		"screenshots": [],
+		"parent": "",
+		"requiredMods": [],
+		"dependencies": [],
+		"dependants": [],
+		"useDependencyInformation": false
+	}]
+}
